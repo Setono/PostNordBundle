@@ -1,14 +1,14 @@
 {
     "name": "setono/post-nord-bundle",
-    "type": "symfony-bundle",
     "description": "Symfony bundle that integrates the PostNord PHP SDK",
+    "license": "MIT",
+    "type": "symfony-bundle",
     "keywords": [
         "symfony",
         "setono",
         "postnord",
         "post nord"
     ],
-    "license": "MIT",
     "require": {
         "php": ">=8.1",
         "setono/post-nord-php-sdk": "^2.0@alpha",
@@ -17,23 +17,15 @@
         "symfony/framework-bundle": "^5.4 || ^6.4 || ^7.0"
     },
     "require-dev": {
-        "kriswallsmith/buzz": "^1.1",
         "matthiasnoback/symfony-config-test": "^4.2",
         "matthiasnoback/symfony-dependency-injection-test": "^4.1",
         "nyholm/psr7": "^1.1",
         "phpunit/phpunit": "^9.6",
         "psalm/plugin-phpunit": "^0.19.0",
-        "setono/code-quality-pack": "^2.7.2"
+        "setono/code-quality-pack": "^2.7.2",
+        "symfony/http-client": "^5.4 || ^6.4 || ^7.0"
     },
-    "config": {
-        "sort-packages": true,
-        "allow-plugins": {
-            "ergebnis/composer-normalize": true,
-            "phpstan/extension-installer": true,
-            "php-http/discovery": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true
-        }
-    },
+    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "Setono\\PostNordBundle\\": "src/"
@@ -44,7 +36,15 @@
             "Tests\\Setono\\PostNordBundle\\": "tests/"
         }
     },
-    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ergebnis/composer-normalize": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    },
     "scripts": {
         "analyse": "psalm",
         "check-style": "ecs check",
