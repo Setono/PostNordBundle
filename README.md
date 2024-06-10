@@ -1,10 +1,10 @@
 # Post Nord bundle
 
 [![Latest Version][ico-version]][link-packagist]
-[![Latest Unstable Version][ico-unstable-version]][link-packagist]
 [![Software License][ico-license]](LICENSE)
-[![Build Status][ico-travis]][link-travis]
-[![Quality Score][ico-code-quality]][link-code-quality]
+[![Build Status][ico-github-actions]][link-github-actions]
+[![Code Coverage][ico-code-coverage]][link-code-coverage]
+[![Mutation testing][ico-infection]][link-infection]
 
 Integrates the [PostNord PHP SDK](https://github.com/Setono/post-nord-php-sdk) into Symfony.
 
@@ -71,11 +71,12 @@ With auto wiring this will work out of the box. If you're not using auto wiring 
 ```
 
 [ico-version]: https://poser.pugx.org/setono/post-nord-bundle/v/stable
-[ico-unstable-version]: https://poser.pugx.org/setono/post-nord-bundle/v/unstable
 [ico-license]: https://poser.pugx.org/setono/post-nord-bundle/license
-[ico-travis]: https://travis-ci.com/Setono/PostNordBundle.svg?branch=master
-[ico-code-quality]: https://img.shields.io/scrutinizer/g/Setono/PostNordBundle.svg?style=flat-square
+[ico-github-actions]: https://github.com/Setono/PostNordBundle/workflows/build/badge.svg
+[ico-code-coverage]: https://codecov.io/gh/Setono/PostNordBundle/branch/master/graph/badge.svg
+[ico-infection]: https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2FSetono%2FPostNordBundle%2F2.x
 
 [link-packagist]: https://packagist.org/packages/setono/post-nord-bundle
-[link-travis]: https://travis-ci.com/Setono/PostNordBundle
-[link-code-quality]: https://scrutinizer-ci.com/g/Setono/PostNordBundle
+[link-github-actions]: https://github.com/Setono/PostNordBundle/actions
+[link-code-coverage]: https://codecov.io/gh/Setono/PostNordBundle
+[link-infection]: https://dashboard.stryker-mutator.io/reports/github.com/Setono/PostNordBundle/master
