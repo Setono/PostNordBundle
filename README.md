@@ -12,14 +12,9 @@ Integrates the [PostNord PHP SDK](https://github.com/Setono/post-nord-php-sdk) i
 
 ### Step 1: Download the bundle
 
-Open a command console, enter your project directory and execute the following command to download the latest stable version of this plugin:
-
 ```bash
-$ composer require setono/post-nord-bundle
+composer require setono/post-nord-bundle
 ```
-
-This command requires you to have Composer installed globally, as explained in the [installation chapter](https://getcomposer.org/doc/00-intro.md) of the Composer documentation.
-
 
 ### Step 2: Enable the bundle
 
