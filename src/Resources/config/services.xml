@@ -4,11 +4,7 @@
     <services>
         <service id="Setono\PostNord\Client\ClientInterface" alias="setono_post_nord.client"/>
         <service id="setono_post_nord.client" class="Setono\PostNord\Client\Client">
-            <argument type="service" id="setono_post_nord.http_client"/>
-            <argument type="service" id="setono_post_nord.request_factory"/>
-            <argument type="service" id="setono_post_nord.stream_factory"/>
             <argument>%setono_post_nord.api_key%</argument>
-            <argument>%setono_post_nord.base_url%</argument>
         </service>
     </services>
 </container>

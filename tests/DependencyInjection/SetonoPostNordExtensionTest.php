@@ -26,18 +26,9 @@ final class SetonoPostNordExtensionTest extends AbstractExtensionTestCase
      */
     public function after_loading_the_correct_parameter_has_been_set(): void
     {
-        $this->load([
-            'base_url' => 'base_url',
-            'http_client' => 'http_client_service_id',
-            'request_factory' => 'request_factory_service_id',
-            'stream_factory' => 'stream_factory_service_id',
-        ]);
+        $this->load();
 
         $this->assertContainerBuilderHasParameter('setono_post_nord.api_key', 'api key');
-        $this->assertContainerBuilderHasParameter('setono_post_nord.base_url', 'base_url');
-        $this->assertContainerBuilderHasParameter('setono_post_nord.http_client', 'http_client_service_id');
-        $this->assertContainerBuilderHasParameter('setono_post_nord.request_factory', 'request_factory_service_id');
-        $this->assertContainerBuilderHasParameter('setono_post_nord.stream_factory', 'stream_factory_service_id');
     }
 
     /**
