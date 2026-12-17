@@ -44,6 +44,11 @@
             "infection/extension-installer": true,
             "php-http/discovery": true
         },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        },
         "sort-packages": true
     },
     "scripts": {
