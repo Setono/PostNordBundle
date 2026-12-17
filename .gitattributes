@@ -8,4 +8,4 @@
 /psalm.xml                  export-ignore
 /README.md                  export-ignore
 /.github                    export-ignore
-/composer-unused.php        export-ignore
+/composer-dependency-analyser.php export-ignore
